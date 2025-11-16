@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website of Jill Patel - B.Tech CSE student at PDEU showcasing projects, skills, and achievements">
+    <title>Jill Patel - Portfolio | B.Tech CSE, PDEU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="p.css">
+    <link rel="script" href="pp.js">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#cover" class="nav-brand">Jill Patel</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#introduction" class="nav-link">Introduction</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#leadership" class="nav-link">Leadership</a>
+                <a href="#awareness" class="nav-link">Global Awareness</a>
+                <a href="#aspirations" class="nav-link">Future Goals</a>
+                <a href="#swot" class="nav-link">SWOT</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cover Page -->
+    <section id="cover" class="cover-section">
+        <div class="cover-content">
+            <div class="profile-image-container">
+                <img src="pic.JPG" alt="Jill Patel - Professional Photo" class="profile-image">
+            </div>
+            <h1 class="cover-name">Jill Patel</h1>
+            <p class="cover-program">B.Tech in Computer Science & Engineering</p>
+            <p class="cover-institution">Pandit Deendayal Energy University</p>
+            <p class="cover-roll">Roll No: 23BCP234</p>
+            <p class="cover-tagline">"Creating, Learning, Leading."</p>
+            <p class="cover-date">Portfolio Submitted: November 2025</p>
+            <button class="scroll-down-btn" onclick="scrollToSection('introduction')">
+                <span>Explore My Journey</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Introduction & Learning Philosophy -->
+    <section id="introduction" class="section">
+        <div class="container">
+            <h2 class="section-title">Introduction & Learning Philosophy</h2>
+            <div class="section-divider"></div>
+            
+            <div class="intro-content">
+                <div class="intro-card">
+                    <p class="intro-text">
+                        Hello! I'm Jill Patel, a passionate Computer Science Engineering student at Pandit Deendayal Energy University. My academic journey has been driven by an insatiable curiosity for technology and its potential to solve real-world problems.
+                    </p>
+                    <p class="intro-text">
+                        From the moment I wrote my first line of code, I knew I had found my calling. The ability to transform abstract ideas into tangible solutions fascinates me, and I approach each new challenge as an opportunity to grow and innovate.
+                    </p>
+                    <p class="intro-text">
+                        My learning philosophy centers on continuous improvement, collaborative problem-solving, and staying adaptable in the ever-evolving tech landscape. I believe that true mastery comes from a combination of theoretical understanding, practical application, and the willingness to learn from both successes and failures.
+                    </p>
+                </div>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-book-open"></i></div>
+                    <h3 class="value-title">Continuous Learning</h3>
+                    <p class="value-text">Embracing new technologies and methodologies to stay at the forefront of innovation.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3 class="value-title">Passion-Driven</h3>
+                    <p class="value-text">Finding joy in every line of code and every problem solved through dedication.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3 class="value-title">Impact-Focused</h3>
+                    <p class="value-text">Building solutions that make a meaningful difference in people's lives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume / CV Section -->
+    <section id="resume" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Resume </h2>
+            <div class="section-divider"></div>
+
+            <div class="resume-grid">
+                <!-- Education -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-graduation-cap resume-icon"></i>
+                        <h3 class="resume-subtitle">Education</h3>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 class="timeline-title">B.Tech in Computer Science & Engineering</h4>
+                        <p class="timeline-institution">Pandit Deendayal Energy University</p>
+                        <p class="timeline-date">2023 - Present</p>
+                        <p class="timeline-detail">CGPA: 8.5/10.0</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 class="timeline-title">Higher Secondary Education</h4>
+                        <p class="timeline-institution">Delhi Public School</p>
+                        <p class="timeline-date">2021 - 2023</p>
+                        <p class="timeline-detail">Percentage: 94.2%</p>
+                    </div>
+                </div>
+
+                <!-- Work Experience -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-briefcase resume-icon"></i>
+                        <h3 class="resume-subtitle">Work Experience</h3>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 class="timeline-title">Software Development Intern</h4>
+                        <p class="timeline-institution">Tech Innovators Pvt. Ltd.</p>
+                        <p class="timeline-date">June 2024 - August 2024</p>
+                        <p class="timeline-detail">Developed web applications using React and Node.js, improving user engagement by 35%</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 class="timeline-title">Research Assistant</h4>
+                        <p class="timeline-institution">PDEU AI Lab</p>
+                        <p class="timeline-date">January 2024 - May 2024</p>
+                        <p class="timeline-detail">Contributed to machine learning research projects focused on natural language processing</p>
+                    </div>
+                </div>
+
+                <!-- Areas of Interest -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-lightbulb resume-icon"></i>
+                        <h3 class="resume-subtitle">Areas of Interest</h3>
+                    </div>
+                    <div class="tag-container">
+                        <span class="skill-tag">Artificial Intelligence</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                        <span class="skill-tag">Data Science</span>
+                        <span class="skill-tag">Cybersecurity</span>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-code resume-icon"></i>
+                        <h3 class="resume-subtitle">Technical Skills</h3>
+                    </div>
+                    <div class="tag-container">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-users resume-icon"></i>
+                        <h3 class="resume-subtitle">Soft Skills</h3>
+                    </div>
+                    <div class="tag-container">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Team Collaboration</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Time Management</span>
+                        <span class="skill-tag">Adaptability</span>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-certificate resume-icon"></i>
+                        <h3 class="resume-subtitle">Certifications</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li>AWS Certified Cloud Practitioner</li>
+                        <li>Google Data Analytics Professional Certificate</li>
+                        <li>Machine Learning Specialization - Stanford Online</li>
+                        <li>Full Stack Web Development - Coursera</li>
+                    </ul>
+                </div>
+
+                <!-- Awards -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-trophy resume-icon"></i>
+                        <h3 class="resume-subtitle">Awards & Achievements</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li>First Place - PDEU Tech Hackathon 2024</li>
+                        <li>Dean's List - Academic Excellence (2023-2024)</li>
+                        <li>Best Innovation Award - National Tech Fest</li>
+                        <li>Outstanding Student Leader Award</li>
+                    </ul>
+                </div>
+
+                <!-- Volunteer Experience -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-hands-helping resume-icon"></i>
+                        <h3 class="resume-subtitle">Volunteer Experience</h3>
+                    </div>
+                    <div class="timeline-item">
+                        <h4 class="timeline-title">Tech Mentor</h4>
+                        <p class="timeline-institution">Code for Good Initiative</p>
+                        <p class="timeline-date">2023 - Present</p>
+                        <p class="timeline-detail">Teaching programming fundamentals to underprivileged students</p>
+                    </div>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <i class="fas fa-palette resume-icon"></i>
+                        <h3 class="resume-subtitle">Hobbies & Interests</h3>
+                    </div>
+                    <div class="tag-container">
+                        <span class="skill-tag">Reading Tech Blogs</span>
+                        <span class="skill-tag">Photography</span>
+                        <span class="skill-tag">Chess</span>
+                        <span class="skill-tag">Hiking</span>
+                        <span class="skill-tag">Open Source Contributing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interdisciplinary Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Interdisciplinary Projects</h2>
+            <div class="section-divider"></div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="picc.png" alt="Smart Campus Navigator">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Campus Navigator</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">AI</span>
+                            <span class="project-tag">Mobile Dev</span>
+                            <span class="project-tag">IoT</span>
+                        </div>
+                        
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Overview</h4>
+                            <p>An intelligent navigation system for university campus that helps students find optimal routes, locate facilities, and receive real-time updates about events and emergency situations.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Objectives</h4>
+                            <ul class="project-list">
+                                <li>Reduce navigation time for new students by 60%</li>
+                                <li>Integrate with campus IoT infrastructure</li>
+                                <li>Provide accessibility features for students with disabilities</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Methodology</h4>
+                            <p>Developed using React Native for cross-platform compatibility, integrated with Google Maps API, and implemented machine learning algorithms for route optimization. Backend built with Node.js and MongoDB for real-time data synchronization.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Outcomes</h4>
+                            <p>Successfully deployed across campus with 1,500+ active users. Achieved 4.7/5 star rating on app stores and reduced average navigation queries to campus help desk by 45%.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Challenges & Solutions</h4>
+                            <p><strong>Challenge:</strong> Indoor navigation accuracy issues. <strong>Solution:</strong> Implemented Bluetooth beacon technology to enhance indoor positioning accuracy to within 2 meters.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="piccc.jpg" alt="EcoTrack - Sustainability App">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">EcoTrack - Personal Carbon Footprint Monitor</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Web Dev</span>
+                            <span class="project-tag">Data Analytics</span>
+                            <span class="project-tag">Sustainability</span>
+                        </div>
+                        
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Overview</h4>
+                            <p>A comprehensive web application that helps individuals track, analyze, and reduce their carbon footprint through daily activity monitoring and personalized recommendations.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Objectives</h4>
+                            <ul class="project-list">
+                                <li>Raise environmental awareness among users</li>
+                                <li>Provide actionable insights for carbon reduction</li>
+                                <li>Create a community platform for sharing eco-friendly practices</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Methodology</h4>
+                            <p>Built with React frontend and Python Flask backend. Integrated third-party APIs for carbon calculation. Implemented data visualization using D3.js and Chart.js for insightful analytics dashboards.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Outcomes</h4>
+                            <p>Helped 500+ users reduce their average carbon footprint by 23% within three months. Featured in university sustainability newsletter and won Best Social Impact Project award.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Challenges & Solutions</h4>
+                            <p><strong>Challenge:</strong> User engagement and habit formation. <strong>Solution:</strong> Implemented gamification features with achievements, leaderboards, and weekly challenges to maintain user motivation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="picccc.jpg" alt="HealthAI Assistant">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HealthAI - Medical Symptom Analyzer</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Machine Learning</span>
+                            <span class="project-tag">Healthcare</span>
+                            <span class="project-tag">NLP</span>
+                        </div>
+                        
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Overview</h4>
+                            <p>An AI-powered chatbot that provides preliminary health insights based on user symptoms, helping bridge the gap between patients and healthcare providers with instant, reliable information.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Objectives</h4>
+                            <ul class="project-list">
+                                <li>Provide instant preliminary health guidance 24/7</li>
+                                <li>Reduce unnecessary emergency room visits</li>
+                                <li>Educate users about common health conditions</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Methodology</h4>
+                            <p>Developed using Python with TensorFlow for deep learning model training. Trained on medical literature datasets and symptom databases. Implemented natural language processing for conversational interface using spaCy and BERT.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Outcomes</h4>
+                            <p>Achieved 87% accuracy in preliminary diagnosis suggestions. Successfully tested with 200+ users who reported high satisfaction rates. Collaborated with medical professionals for validation.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4 class="project-subtitle">Challenges & Solutions</h4>
+                            <p><strong>Challenge:</strong> Ensuring medical accuracy and ethical compliance. <strong>Solution:</strong> Partnered with healthcare professionals for supervision, implemented strict disclaimers, and included emergency contact features for serious symptoms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Skill Development -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Advanced Skill Development</h2>
+            <div class="section-divider"></div>
+
+            <div class="skills-grid">
+                <!-- Skill 1 -->
+                <div class="skill-card">
+                    <h3 class="skill-title">Full-Stack Web Development</h3>
+                    <p class="skill-description">
+                        Proficient in building end-to-end web applications using modern frameworks and best practices. Experienced with React, Node.js, Express, and database management systems.
+                    </p>
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <span class="code-language">JavaScript</span>
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <pre class="code-content">
+// Example: RESTful API endpoint
+app.post('/api/users', async (req, res) => {
+  try {
+    const user = await User.create(req.body);
+    res.status(201).json({
+      success: true,
+      data: user
+    });
+  } catch (error) {
+    res.status(400).json({
+      success: false,
+      error: error.message
+    });
+  }
+});</pre>
+                    </div>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="skill-card">
+                    <h3 class="skill-title">Machine Learning & AI</h3>
+                    <p class="skill-description">
+                        Experienced in developing and deploying machine learning models using Python, TensorFlow, and scikit-learn. Focus on supervised learning, neural networks, and NLP applications.
+                    </p>
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <span class="code-language">Python</span>
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <pre class="code-content">
+# Example: Neural Network Model
+from tensorflow import keras
+
+model = keras.Sequential([
+    keras.layers.Dense(128, activation='relu'),
+    keras.layers.Dropout(0.2),
+    keras.layers.Dense(64, activation='relu'),
+    keras.layers.Dense(10, activation='softmax')
+])
+
+model.compile(optimizer='adam',
+              loss='sparse_categorical_crossentropy',
+              metrics=['accuracy'])</pre>
+                    </div>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="skill-card">
+                    <h3 class="skill-title">Data Structures & Algorithms</h3>
+                    <p class="skill-description">
+                        Strong foundation in algorithmic problem-solving with expertise in optimization techniques, graph algorithms, dynamic programming, and computational complexity analysis.
+                    </p>
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <span class="code-language">Java</span>
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <pre class="code-content">
+// Example: Binary Search Implementation
+public int binarySearch(int[] arr, int target) {
+    int left = 0, right = arr.length - 1;
+    
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+        
+        if (arr[mid] == target) return mid;
+        if (arr[mid] < target) left = mid + 1;
+        else right = mid - 1;
+    }
+    return -1; // Not found
+}</pre>
+                    </div>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="skill-card">
+                    <h3 class="skill-title">Cloud & DevOps</h3>
+                    <p class="skill-description">
+                        Knowledgeable in cloud computing platforms (AWS, Azure), containerization with Docker, CI/CD pipelines, and infrastructure automation for scalable application deployment.
+                    </p>
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <span class="code-language">YAML</span>
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <pre class="code-content">
+# Example: Docker Compose Configuration
+version: '3.8'
+services:
+  web:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+  api:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    depends_on:
+      - database
+  database:
+    image: postgres:14
+    volumes:
+      - db-data:/var/lib/postgresql/data</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaborative & Leadership Experience -->
+    <section id="leadership" class="section">
+        <div class="container">
+            <h2 class="section-title">Collaborative & Leadership Experience</h2>
+            <div class="section-divider"></div>
+
+            <div class="leadership-timeline">
+                <div class="timeline-card">
+                    <div class="timeline-badge"><i class="fas fa-users"></i></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-card-title">President - Computer Science Society</h3>
+                        <p class="timeline-meta">PDEU | 2024 - Present | Team Size: 50+ members</p>
+                        <h4 class="responsibilities-title">Responsibilities:</h4>
+                        <ul class="responsibilities-list">
+                            <li>Led organization of annual tech fest with 500+ participants from 20+ colleges</li>
+                            <li>Coordinated weekly workshops on emerging technologies (AI, Blockchain, Cloud)</li>
+                            <li>Managed budget of ₹2,00,000 for society activities and events</li>
+                            <li>Mentored 15 junior students in their academic and technical development</li>
+                        </ul>
+                        <div class="impact-section">
+                            <strong>Impact:</strong> Increased society membership by 60% and secured sponsorships worth ₹3,50,000 for events.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="timeline-badge"><i class="fas fa-code"></i></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-card-title">Team Lead - Hackathon Project</h3>
+                        <p class="timeline-meta">National Tech Hackathon 2024 | Team Size: 5 members</p>
+                        <h4 class="responsibilities-title">Responsibilities:</h4>
+                        <ul class="responsibilities-list">
+                            <li>Coordinated project planning and task delegation among team members</li>
+                            <li>Implemented agile methodology for rapid prototyping within 48 hours</li>
+                            <li>Presented final solution to panel of industry experts and investors</li>
+                            <li>Managed version control and code integration using Git</li>
+                        </ul>
+                        <div class="impact-section">
+                            <strong>Impact:</strong> Won first place among 50+ teams with our AI-powered solution for traffic management.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="timeline-badge"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-card-title">Teaching Assistant - Data Structures Course</h3>
+                        <p class="timeline-meta">PDEU | 2023 - 2024 | Students: 80+</p>
+                        <h4 class="responsibilities-title">Responsibilities:</h4>
+                        <ul class="responsibilities-list">
+                            <li>Conducted doubt-clearing sessions and lab demonstrations</li>
+                            <li>Graded assignments and provided constructive feedback</li>
+                            <li>Created supplementary learning materials and coding challenges</li>
+                            <li>Assisted professor in curriculum development and exam preparation</li>
+                        </ul>
+                        <div class="impact-section">
+                            <strong>Impact:</strong> Helped improve overall class performance by 25% and received excellent student feedback ratings.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="timeline-badge"><i class="fas fa-project-diagram"></i></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-card-title">Open Source Contributor - Community Projects</h3>
+                        <p class="timeline-meta">GitHub | 2023 - Present | Global Collaboration</p>
+                        <h4 class="responsibilities-title">Responsibilities:</h4>
+                        <ul class="responsibilities-list">
+                            <li>Contributed bug fixes and feature enhancements to 10+ repositories</li>
+                            <li>Collaborated with developers across different time zones</li>
+                            <li>Reviewed pull requests and provided code feedback</li>
+                            <li>Documented code and created tutorials for new contributors</li>
+                        </ul>
+                        <div class="impact-section">
+                            <strong>Impact:</strong> Made 100+ commits across various projects, helping improve software used by thousands of users worldwide.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Awareness & Ethics -->
+    <section id="awareness" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Global Awareness & Ethics</h2>
+            <div class="section-divider"></div>
+
+            <div class="case-study">
+                <div class="case-study-image">
+                    <img src="https://via.placeholder.com/1200x400" alt="AI Ethics Case Study">
+                </div>
+                <div class="case-study-content">
+                    <h3 class="case-study-title">Case Study: Ethical AI in Facial Recognition Technology</h3>
+                    
+                    <div class="case-section">
+                        <h4 class="case-subtitle">Context</h4>
+                        <p>
+                            The rapid deployment of facial recognition technology in public spaces has raised significant concerns about privacy, consent, and potential biases. This technology is increasingly used in law enforcement, security systems, and even commercial applications.
+                        </p>
+                    </div>
+
+                    <div class="case-section">
+                        <h4 class="case-subtitle">Ethical Concerns</h4>
+                        <ul class="case-list">
+                            <li><strong>Privacy Invasion:</strong> Mass surveillance without explicit consent violates individual privacy rights</li>
+                            <li><strong>Algorithmic Bias:</strong> Studies show higher error rates for minorities and women, leading to discrimination</li>
+                            <li><strong>Data Security:</strong> Storage of biometric data creates risks of breaches and misuse</li>
+                            <li><strong>Lack of Transparency:</strong> Many systems operate as "black boxes" without accountability</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-section">
+                        <h4 class="case-subtitle">My Reflection</h4>
+                        <p>
+                            As a future technology professional, I recognize that innovation must be balanced with ethical responsibility. The facial recognition case study taught me several crucial lessons:
+                        </p>
+                        <p>
+                            <strong>1. Human Impact First:</strong> Before deploying any technology, we must thoroughly assess its impact on all stakeholders, particularly vulnerable communities.
+                        </p>
+                        <p>
+                            <strong>2. Inclusive Design:</strong> AI systems must be trained on diverse datasets and tested rigorously to eliminate biases. Diversity in development teams is equally important.
+                        </p>
+                        <p>
+                            <strong>3. Transparency and Consent:</strong> Users should have clear information about how their data is collected, used, and stored, with meaningful opt-in/opt-out mechanisms.
+                        </p>
+                        <p>
+                            <strong>4. Continuous Monitoring:</strong> Ethical responsibility doesn't end at deployment. Systems need ongoing audits and updates to address emerging concerns.
+                        </p>
+                    </div>
+
+                    <div class="case-section">
+                        <h4 class="case-subtitle">Personal Commitment</h4>
+                        <p>
+                            This reflection has shaped my approach to technology development. I am committed to:
+                        </p>
+                        <ul class="case-list">
+                            <li>Advocating for ethical guidelines in all projects I work on</li>
+                            <li>Prioritizing user privacy and data protection in system design</li>
+                            <li>Staying informed about global technology ethics discussions</li>
+                            <li>Speaking up when I observe practices that could harm individuals or communities</li>
+                            <li>Continuing education on responsible AI and ethical computing principles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Aspirations -->
+    <section id="aspirations" class="section">
+        <div class="container">
+            <h2 class="section-title">Future Aspirations</h2>
+            <div class="section-divider"></div>
+
+            <div class="aspirations-content">
+                <div class="aspiration-card">
+                    <div class="aspiration-icon"><i class="fas fa-rocket"></i></div>
+                    <h3 class="aspiration-title">Short-Term Goals (1-2 Years)</h3>
+                    <ul class="aspiration-list">
+                        <li>Complete B.Tech with honors and secure admission in a top-tier graduate program</li>
+                        <li>Gain practical industry experience through internships at leading tech companies</li>
+                        <li>Contribute to 5+ significant open-source projects in AI/ML domain</li>
+                        <li>Publish research paper on machine learning applications in sustainable technology</li>
+                        <li>Obtain advanced certifications in Cloud Architecture and AI Engineering</li>
+                    </ul>
+                </div>
+
+                <div class="aspiration-card">
+                    <div class="aspiration-icon"><i class="fas fa-trophy"></i></div>
+                    <h3 class="aspiration-title">Medium-Term Goals (3-5 Years)</h3>
+                    <ul class="aspiration-list">
+                        <li>Pursue Master's degree in Artificial Intelligence or Computer Science from a prestigious university</li>
+                        <li>Work as a Machine Learning Engineer or Full-Stack Developer at a product-based company</li>
+                        <li>Lead cross-functional teams in developing innovative technological solutions</li>
+                        <li>Mentor students and contribute to educational initiatives in underserved communities</li>
+                        <li>Build a portfolio of impactful projects addressing real-world problems</li>
+                    </ul>
+                </div>
+
+                <div class="aspiration-card">
+                    <div class="aspiration-icon"><i class="fas fa-star"></i></div>
+                    <h3 class="aspiration-title">Long-Term Vision (5+ Years)</h3>
+                    <ul class="aspiration-list">
+                        <li>Become a technical leader or architect shaping product strategy and innovation</li>
+                        <li>Found or co-found a tech startup focused on sustainable and ethical AI solutions</li>
+                        <li>Contribute to academic research and potentially pursue PhD in specialized AI field</li>
+                        <li>Establish a non-profit initiative to improve tech education accessibility in India</li>
+                        <li>Achieve recognition as a thought leader in ethical AI and sustainable technology</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="learning-plan">
+                <h3 class="learning-plan-title">Continuous Learning Plan</h3>
+                <div class="learning-grid">
+                    <div class="learning-item">
+                        <i class="fas fa-brain"></i>
+                        <h4>Technical Skills</h4>
+                        <p>Advanced ML algorithms, distributed systems, quantum computing basics</p>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Soft Skills</h4>
+                        <p>Executive communication, strategic thinking, cross-cultural collaboration</p>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Domain Knowledge</h4>
+                        <p>Healthcare tech, fintech, climate tech, education technology</p>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Business Acumen</h4>
+                        <p>Product management, entrepreneurship, market analysis, funding strategies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SWOT Analysis -->
+    <section id="swot" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Self-Assessment & SWOT Analysis</h2>
+            <div class="section-divider"></div>
+
+            <div class="reflection-text">
+                <p>
+                    Through my academic journey and various projects, I've gained valuable insights into my capabilities and areas for growth. This SWOT analysis represents an honest self-assessment that guides my personal and professional development.
+                </p>
+            </div>
+
+            <div class="swot-grid">
+                <div class="swot-card swot-strengths">
+                    <div class="swot-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Strengths</h3>
+                    </div>
+                    <ul class="swot-list">
+                        <li>Strong foundation in programming and algorithmic problem-solving</li>
+                        <li>Quick learner with ability to adapt to new technologies</li>
+                        <li>Effective team player with proven leadership experience</li>
+                        <li>Passionate about continuous learning and self-improvement</li>
+                        <li>Good balance between technical depth and breadth</li>
+                        <li>Strong communication skills, both written and verbal</li>
+                        <li>Commitment to ethical technology development</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card swot-weaknesses">
+                    <div class="swot-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Weaknesses</h3>
+                    </div>
+                    <ul class="swot-list">
+                        <li>Limited real-world industry experience compared to peers</li>
+                        <li>Sometimes struggle with time management during multiple deadlines</li>
+                        <li>Need to improve public speaking confidence for large audiences</li>
+                        <li>Can be overly detail-oriented, affecting project timeline</li>
+                        <li>Limited exposure to enterprise-scale system architecture</li>
+                        <li>Working on improving delegation skills in team settings</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card swot-opportunities">
+                    <div class="swot-header">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Opportunities</h3>
+                    </div>
+                    <ul class="swot-list">
+                        <li>Growing demand for AI/ML professionals in industry</li>
+                        <li>Emerging fields like quantum computing and edge AI</li>
+                        <li>Increasing focus on sustainable and ethical technology</li>
+                        <li>Opportunities for research collaboration with industry</li>
+                        <li>Rising startup ecosystem in India for tech innovation</li>
+                        <li>Global remote work opportunities in tech sector</li>
+                        <li>Government initiatives supporting digital innovation</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card swot-threats">
+                    <div class="swot-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Threats</h3>
+                    </div>
+                    <ul class="swot-list">
+                        <li>Rapidly changing technology landscape requiring constant upskilling</li>
+                        <li>High competition for top positions in tech companies</li>
+                        <li>Economic uncertainties affecting hiring and opportunities</li>
+                        <li>Risk of technical skills becoming obsolete without continuous learning</li>
+                        <li>Increasing complexity of technology requiring deeper specialization</li>
+                        <li>Balancing breadth vs depth in skill development</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="growth-reflection">
+                <h3 class="growth-title">Reflection on Growth</h3>
+                <p>
+                    This portfolio represents not just my accomplishments but also my journey of continuous learning and growth. Each project taught me valuable lessons about technical excellence, teamwork, and the importance of user-centric design. The challenges I faced helped me develop resilience and problem-solving skills that extend beyond technical domains.
+                </p>
+                <p>
+                    Looking ahead, I am committed to addressing my weaknesses through targeted learning and seeking opportunities that push me out of my comfort zone. I will leverage my strengths to contribute meaningfully to projects while remaining humble and open to feedback.
+                </p>
+                <p>
+                    My goal is not perfection but consistent progress—becoming 1% better every day through deliberate practice, meaningful collaboration, and staying curious about the world around me.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="section-divider"></div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">
+                        "Jill has consistently demonstrated exceptional technical aptitude and a genuine passion for learning. Her work on the Smart Campus Navigator project showcased not only her coding skills but also her ability to understand user needs and deliver practical solutions. She has the rare combination of technical depth and leadership qualities that will serve her well in her career."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4 class="author-name">Dr. Rajesh Kumar</h4>
+                            <p class="author-title">Professor, Computer Science Department</p>
+                            <p class="author-institution">Pandit Deendayal Energy University</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">
+                        "During her internship at our company, Jill proved to be a quick learner and a valuable team member. She took ownership of her projects and wasn't afraid to ask questions or propose innovative solutions. Her code quality and attention to detail were impressive for someone at her level. I have no doubt she will excel in whatever path she chooses."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4 class="author-name">Priya Sharma</h4>
+                            <p class="author-title">Senior Software Engineer</p>
+                            <p class="author-institution">Tech Innovators Pvt. Ltd.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">
+                        "As Jill's mentor in the Code for Good initiative, I've witnessed her dedication to using technology for social impact. She has a natural ability to break down complex concepts for beginners and genuinely cares about making tech education accessible to all. Her commitment to ethical technology development is commendable and much needed in our industry."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4 class="author-name">Amit Patel</h4>
+                            <p class="author-title">Founder & Lead Mentor</p>
+                            <p class="author-institution">Code for Good Initiative</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2025 Jill Patel. All rights reserved.</p>
+                <p class="footer-text">Built with passion for technology and commitment to excellence.</p>
+                <div class="footer-links">
+                    <a href="#cover" class="footer-link">Back to Top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="pp.js"></script>
+        <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="section-divider"></div>
+
+            <div class="contact-content">
+                <div class="contact-card">
+                    <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +91 8849909208</p>
+                    <p><i class="fas fa-envelope"></i> <strong>Email:</strong> jill.patel6156@gmail.com</p>
+            
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
